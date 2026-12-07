@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+<title id="title">ブラウザの閲覧履歴</title><desc id="desc">時計とページが並ぶ閲覧履歴の画面。虫眼鏡で前に見たページを探す。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dceffc"/><stop offset="1" stop-color="#f3f9ff"/></linearGradient></defs>
+<rect width="1200" height="720" rx="44" fill="url(#bg)"/><circle cx="1080" cy="100" r="160" fill="#bbdef8"/><circle cx="83" cy="670" r="158" fill="#c4eafa"/>
+<rect x="196" y="103" width="706" height="495" rx="38" fill="#a6dbff" opacity=".55"/>
+<rect x="175" y="80" width="706" height="495" rx="38" fill="#fff" stroke="#153e68" stroke-width="8"/><path d="M179 161h697" stroke="#153e68" stroke-width="7"/>
+<circle cx="226" cy="122" r="12" fill="#ec996e"/><circle cx="260" cy="122" r="12" fill="#6ed0cb"/><circle cx="294" cy="122" r="12" fill="#8eb7e8"/>
+<g fill="#eaf6ff"><rect x="335" y="103" width="489" height="40" rx="20"/><rect x="246" y="206" width="535" height="82" rx="20"/><rect x="246" y="317" width="535" height="82" rx="20"/><rect x="246" y="428" width="535" height="82" rx="20"/></g>
+<path d="M310 246h320m-320 111h263m-263 111h300" stroke="#4d8dc7" stroke-width="14" stroke-linecap="round"/>
+<g fill="#1065a1"><circle cx="276" cy="246" r="12"/><circle cx="276" cy="357" r="12"/><circle cx="276" cy="468" r="12"/></g>
+<circle cx="876" cy="432" r="125" fill="#e1fbf6" stroke="#123d66" stroke-width="15"/><path d="M965 521l115 117" stroke="#123d66" stroke-width="32" stroke-linecap="round"/>
+<circle cx="876" cy="432" r="70" fill="#fff" stroke="#157f90" stroke-width="9"/><path d="M876 386v48l30 20" fill="none" stroke="#157f90" stroke-width="10" stroke-linecap="round"/>
+</svg>
